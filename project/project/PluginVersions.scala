@@ -2,7 +2,7 @@ object PV {
   val izumi    = "1.3.0-M4"
   val packager = "1.12.0"
 
-  val sbt_scoverage = "2.4.4"
+  val sbt_scoverage = "2.4.5"
   val sbt_pgp       = "2.3.2"
 
   val scala_js_version = "1.22.0"
