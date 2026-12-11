@@ -1810,7 +1810,7 @@ lazy val `idealingua-v1` = (project in file("."))
             ),
     ThisBuild / scmInfo := Some(ScmInfo(uri("https://github.com/7mind/izumi"), "scm:git:https://github.com/7mind/izumi.git")),
     ThisBuild / scalacOptions += s"""-Xmacro-settings:scalatest-version=${V.scalatest}""",
-    ThisBuild / scalacOptions += s"""-Xmacro-settings:scalajs-version=1.22.0""",
+    ThisBuild / scalacOptions += s"""-Xmacro-settings:scalajs-version=1.23.0""",
     ThisBuild / scalacOptions += s"-Xmacro-settings:generated-sbt-version=${V.generated_sbt}",
     ThisBuild / scalacOptions += s"""-Xmacro-settings:crossproject-version=${"1.4.0"}""",
     ThisBuild / scalacOptions += s"-Xmacro-settings:is-ci=${insideCI.value}"
