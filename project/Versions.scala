@@ -6,7 +6,7 @@ object V {
   val http4s       = "0.23.39"
   val http4s_blaze = "0.23.18"
 
-  val scalameta = "4.16.1"
+  val scalameta = "4.16.2"
   val fastparse = "3.1.1" // 3.0.0 is available for Scala 3
 
   val scala_xml = "2.4.0"
